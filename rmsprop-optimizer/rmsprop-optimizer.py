@@ -14,6 +14,7 @@ def rmsprop_step(
     # Write code here
     g = np.asarray(g)
     s = np.asarray(s)
+    w = np.asarray(w)
     new_s = beta * s + (1 - beta) * g * g
 
     new_w = w - (lr / np.sqrt(new_s + eps)*g)
